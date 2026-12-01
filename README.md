@@ -1,22 +1,22 @@
-# ScrumSim AI
+# 🤖 ScrumSim AI
 
-ScrumSim AI is an interactive Scrum meeting simulator that I created as my final project for my Practical AI class at App.
+ScrumSim AI is an interactive Scrum meeting simulator that I created as my final project for my **Practical AI class at App**. 🎓
 
-I built the project with Hermes, an AI agent, to explore how AI can be used to create a practical and interactive learning experience. The user takes the role of a developer and participates in sprint planning with a team of AI-powered Scrum agents.
+I built the project with **Hermes**, an AI agent, to explore how AI can be used to create a practical and interactive learning experience. The user takes the role of a developer and participates in sprint planning with a team of AI-powered Scrum agents.
 
-## About the Project
+## 📌 About the Project
 
 ScrumSim AI simulates a Scrum meeting with three AI team members:
 
-- **Alex — Scrum Master:** Keeps the meeting focused and guides the team through the Scrum process.
-- **Maya — Product Owner:** Focuses on user needs, priorities, business value, and acceptance criteria.
-- **Jordan — Tech Lead:** Focuses on technical risks, dependencies, complexity, and feasibility.
+- **Alex — Scrum Master:** Keeps the meeting focused and guides the team through the Scrum process. 🧭
+- **Maya — Product Owner:** Focuses on user needs, priorities, business value, and acceptance criteria. 🎯
+- **Jordan — Tech Lead:** Focuses on technical risks, dependencies, complexity, and feasibility. 💻
 
 Instead of simply giving the user answers, the agents use Socratic questions to help the user think through decisions.
 
-During the simulation, the user works through project priorities, requirements, technical risks, story estimates, and sprint commitments. At the end of the meeting, ScrumSim AI generates a sprint backlog based on the discussion.
+During the simulation, the user works through project priorities, requirements, technical risks, story estimates, and sprint commitments. At the end of the meeting, ScrumSim AI generates a sprint backlog based on the discussion. 🚀
 
-## Why I Made It
+## 💡 Why I Made It
 
 I wanted to create something that combined AI with a realistic team workflow.
 
@@ -24,7 +24,7 @@ Scrum meetings can be difficult to understand without participating in one. This
 
 It also gave me an opportunity to explore AI-assisted software development by using Hermes to help build a full-stack application.
 
-## Features
+## ✨ Features
 
 - Interactive Scrum meeting simulation
 - Three AI-powered Scrum team roles
@@ -36,18 +36,18 @@ It also gave me an opportunity to explore AI-assisted software development by us
 - Story points, priorities, and acceptance criteria
 - Mock mode when an API key is unavailable
 
-## How It Works
+## 🔄 How It Works
 
 1. The user selects a project scenario.
 2. The user joins the simulated meeting as the developer.
 3. The AI team members ask questions based on their roles.
 4. The user works through priorities, requirements, risks, and estimates.
 5. The team reaches a sprint commitment.
-6. ScrumSim AI generates a sprint backlog from the conversation.
+6. ScrumSim AI generates a sprint backlog from the conversation. ✅
 
 The goal is not for the AI to make every decision. The goal is to help the user think through decisions as a member of a Scrum team.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 
@@ -68,9 +68,9 @@ The goal is not for the AI to make every decision. The goal is to help the user 
 
 ### AI-Assisted Development
 
-- Hermes AI Agent
+- Hermes AI Agent 🤖
 
-## Running the Project
+## ▶️ Running the Project
 
 ### Prerequisites
 
@@ -160,9 +160,9 @@ npm install
 npm run dev
 ```
 
-Open the local address displayed by Vite in your browser.
+Open the local address displayed by Vite in your browser. 🎉
 
-## What I Learned
+## 📚 What I Learned
 
 This project helped me gain experience with:
 
@@ -176,16 +176,16 @@ This project helped me gain experience with:
 - Designing AI around a practical use case
 - Building a full-stack project with an AI agent
 
-## Course Information
+## 🎓 Course Information
 
-This project was created as the final project for my Practical AI class at App.
+This project was created as the final project for my **Practical AI class at App**.
 
-The application was built with the help of Hermes, an AI agent.
+The application was built with the help of **Hermes, an AI agent**. 🤖
 
-## Author
+## 👩‍💻 Author
 
 Created by [vannafay](https://github.com/vannafay).
 
-## Repository
+## 🔗 Repository
 
 [View ScrumSim AI on GitHub](https://github.com/vannafay/scrum-sim-ai)
