@@ -1,6 +1,6 @@
 # 🤖 ScrumSim AI
 
-ScrumSim AI is an interactive Scrum meeting simulator that I created as my final project for my **Practical AI class at App**. 🎓
+ScrumSim AI is an interactive Scrum meeting simulator that I created as my final project for my **Practical AI class at Appalachain State University**. 🎓
 
 I built the project with **Hermes**, an AI agent, to explore how AI can be used to create a practical and interactive learning experience. The user takes the role of a developer and participates in sprint planning with a team of AI-powered Scrum agents.
 
@@ -178,7 +178,7 @@ This project helped me gain experience with:
 
 ## 🎓 Course Information
 
-This project was created as the final project for my **Practical AI class at App**.
+This project was created as the final project for my **Practical AI class at Appalachain State University**.
 
 The application was built with the help of **Hermes, an AI agent**. 🤖
 
