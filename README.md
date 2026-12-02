@@ -1,56 +1,53 @@
 # 🤖 ScrumSim AI
 
-ScrumSim AI is an interactive Scrum meeting simulator that I created as my final project for my **Practical AI class at Appalachain State University**. 🎓
+**An AI-powered Scrum meeting simulator that helps developers practice sprint planning, collaboration, and technical decision-making.**
 
-I built the project with **Hermes**, an AI agent, to explore how AI can be used to create a practical and interactive learning experience. The user takes the role of a developer and participates in sprint planning with a team of AI-powered Scrum agents.
+ScrumSim AI is an interactive full-stack application developed as my final project for Practical AI at Appalachian State University.
 
-## 📌 About the Project
+The application places the user in the role of a developer participating in a simulated Scrum meeting alongside three AI-powered teammates. Through role-based AI agents and Socratic questioning, users work through project requirements, priorities, technical challenges, and sprint commitments.
 
-ScrumSim AI simulates a Scrum meeting with three AI team members:
+Rather than making decisions for the user, ScrumSim AI encourages critical thinking and simulates the collaborative decision-making process of a real software development team.
 
-- **Alex — Scrum Master:** Keeps the meeting focused and guides the team through the Scrum process. 🧭
-- **Maya — Product Owner:** Focuses on user needs, priorities, business value, and acceptance criteria. 🎯
-- **Jordan — Tech Lead:** Focuses on technical risks, dependencies, complexity, and feasibility. 💻
-
-Instead of simply giving the user answers, the agents use Socratic questions to help the user think through decisions.
-
-During the simulation, the user works through project priorities, requirements, technical risks, story estimates, and sprint commitments. At the end of the meeting, ScrumSim AI generates a sprint backlog based on the discussion. 🚀
-
-## 💡 Why I Made It
-
-I wanted to create something that combined AI with a realistic team workflow.
-
-Scrum meetings can be difficult to understand without participating in one. This project gives users a way to practice sprint planning, estimation, decision-making, and team communication in a simulated environment.
-
-It also gave me an opportunity to explore AI-assisted software development by using Hermes to help build a full-stack application.
+---
 
 ## ✨ Features
 
-- Interactive Scrum meeting simulation
-- Three AI-powered Scrum team roles
-- Role-based and Socratic prompting
-- Real-time communication using WebSockets
-- Guided sprint planning process
-- Multiple practice scenarios
-- Automatic sprint backlog generation
-- Story points, priorities, and acceptance criteria
-- Mock mode when an API key is unavailable
+- **Interactive Scrum Meetings:** Participate in a simulated sprint planning meeting as a development team member.
+- **AI-Powered Team Members:** Collaborate with three AI agents representing different Scrum roles.
+- **Socratic Questioning:** AI agents ask guided questions to encourage critical thinking instead of simply providing answers.
+- **Role-Based AI Responses:** Each agent approaches discussions from a different perspective.
+- **Real-Time Communication:** WebSockets support live communication between the frontend and backend.
+- **Project Scenarios:** Practice with multiple simulated project scenarios.
+- **Sprint Planning:** Discuss priorities, requirements, technical risks, and story estimates.
+- **Automatic Sprint Backlog Generation:** Generate a structured sprint backlog from the meeting discussion.
+- **Mock Mode:** Continue exploring the application when a live AI API key is unavailable.
+
+## 👥 Meet the AI Team
+
+ScrumSim AI includes three AI-powered team members, each with a distinct responsibility.
+
+| Team Member | Scrum Role | Responsibility |
+|---|---|---|
+| Alex | Scrum Master | Guides the meeting, maintains focus, and facilitates the Scrum process. |
+| Maya | Product Owner | Focuses on user needs, priorities, business value, and acceptance criteria. |
+| Jordan | Tech Lead | Evaluates technical feasibility, dependencies, complexity, and potential risks. |
+
+The user participates as the developer, contributing to discussions and working with the AI team to make sprint planning decisions.
 
 ## 🔄 How It Works
 
-1. The user selects a project scenario.
-2. The user joins the simulated meeting as the developer.
-3. The AI team members ask questions based on their roles.
-4. The user works through priorities, requirements, risks, and estimates.
-5. The team reaches a sprint commitment.
-6. ScrumSim AI generates a sprint backlog from the conversation. ✅
+1. **Choose a Scenario:** Select a project scenario to begin a simulated Scrum meeting.
+2. **Join the Team:** Participate as the developer alongside the three AI team members.
+3. **Discuss Requirements:** Work through project goals, user needs, and priorities.
+4. **Evaluate Technical Decisions:** Discuss dependencies, risks, complexity, and story estimates.
+5. **Establish Sprint Commitments:** Collaborate with the team to determine what work should be included in the sprint.
+6. **Generate the Backlog:** Receive a structured sprint backlog based on the meeting discussion.
 
-The goal is not for the AI to make every decision. The goal is to help the user think through decisions as a member of a Scrum team.
+The goal is to create a practical learning environment where users develop their understanding of Scrum through participation rather than passive instruction.
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-
 - React
 - TypeScript
 - Vite
@@ -59,40 +56,61 @@ The goal is not for the AI to make every decision. The goal is to help the user 
 - Lucide React
 
 ### Backend
-
 - Python
 - FastAPI
 - WebSockets
+- Pydantic
 - OpenAI-compatible API
 - Abacus.AI RouteLLM
 
 ### AI-Assisted Development
+- Hermes AI Agent
 
-- Hermes AI Agent 🤖
+## 📁 Project Structure
 
-## ▶️ Running the Project
+```text
+scrum-sim-ai/
+│
+├── backend/
+│   ├── main.py
+│   ├── requirements.txt
+│   └── ...
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── ...
+│
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these instructions to run ScrumSim AI locally.
 
 ### Prerequisites
 
-Make sure the following are installed:
+Make sure you have the following installed:
 
 - Python
 - Node.js
 - npm
 - Git
 
-An API key is required for live AI-generated responses. Without one, the backend will run in mock mode.
+A compatible AI API key is required for live AI-generated responses. The application also supports mock mode when an API key is unavailable.
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/vannafay/scrum-sim-ai.git
+
 cd scrum-sim-ai
 ```
 
 ### 2. Set Up the Backend
 
-Move into the backend folder:
+Navigate to the backend directory:
 
 ```bash
 cd backend
@@ -104,88 +122,114 @@ Create a Python virtual environment:
 python -m venv .venv
 ```
 
-Activate it on macOS or Linux:
+Activate the environment.
 
-```bash
-source .venv/bin/activate
-```
-
-Activate it on Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-Install the backend dependencies:
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Configure the API Key
+### 3. Configure the AI API Key
 
-Set the `OPENAI_API_KEY` environment variable.
+Set your `OPENAI_API_KEY` environment variable.
 
-On macOS or Linux:
-
-```bash
-export OPENAI_API_KEY="your-api-key"
-```
-
-On Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 $env:OPENAI_API_KEY="your-api-key"
 ```
 
-The backend uses an OpenAI-compatible client configured for Abacus.AI RouteLLM. If an API key is unavailable, ScrumSim AI automatically uses mock responses.
+**macOS / Linux:**
+
+```bash
+export OPENAI_API_KEY="your-api-key"
+```
+
+The backend uses an OpenAI-compatible client configured for Abacus.AI RouteLLM.
+
+If an API key is unavailable, the application can run using mock responses.
 
 ### 4. Start the Backend
+
+From the backend directory, run:
 
 ```bash
 uvicorn main:app --reload
 ```
 
-The backend will be available at `http://localhost:8000`.
+The backend will run at:
+
+```text
+http://localhost:8000
+```
 
 ### 5. Start the Frontend
 
-Keep the backend running and open a second terminal.
-
-From the project's root folder, run:
+Open a second terminal window and navigate to the project directory.
 
 ```bash
-cd frontend
+cd scrum-sim-ai/frontend
+```
+
+Install the frontend dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local address displayed by Vite in your browser. 🎉
+Open the local URL provided by Vite in your browser.
 
-## 📚 What I Learned
+You should now be able to interact with ScrumSim AI!
 
-This project helped me gain experience with:
+## 🎓 What I Learned
 
-- AI agents and role-based prompting
-- Socratic prompting
-- AI-assisted software development
-- React and TypeScript
-- Python and FastAPI
-- Real-time communication with WebSockets
-- Connecting a frontend to an AI-powered backend
-- Designing AI around a practical use case
-- Building a full-stack project with an AI agent
+Developing ScrumSim AI provided hands-on experience with several areas of software development and artificial intelligence:
 
-## 🎓 Course Information
+- Designing and implementing role-based AI agents.
+- Using Socratic prompting to encourage critical thinking.
+- Exploring AI applications in Agile and Scrum workflows.
+- Building a full-stack application using React, TypeScript, and Python.
+- Developing backend services with FastAPI.
+- Implementing real-time communication with WebSockets.
+- Connecting frontend components to AI-powered backend services.
+- Exploring AI-assisted software development using Hermes.
+- Translating a practical software engineering problem into an interactive application.
 
-This project was created as the final project for my **Practical AI class at Appalachain State University**.
+## 💡 Motivation
 
-The application was built with the help of **Hermes, an AI agent**. 🤖
+I created ScrumSim AI to explore how artificial intelligence could make learning software development processes more interactive.
+
+Scrum is best understood through collaboration and participation. By simulating a development team with distinct responsibilities, this project gives users an opportunity to practice the conversations and decisions that happen during real sprint planning meetings.
+
+I am particularly interested in the intersection of artificial intelligence and software engineering, and this project allowed me to explore how AI agents can support rather than replace human decision-making.
 
 ## 👩‍💻 Author
 
-Created by [vannafay](https://github.com/vannafay).
+**Savannah Heafner**
 
-## 🔗 Repository
+Computer Science Student | Appalachian State University
 
-[View ScrumSim AI on GitHub](https://github.com/vannafay/scrum-sim-ai)
+GitHub: [@vannafay](https://github.com/vannafay)
+
+---
+
+*Developed as a final project for Practical AI at Appalachian State University.*
